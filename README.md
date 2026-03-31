@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hola, soy Thayron
 
-<!--
-**thay04alvarado-a11y/thay04alvarado-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Desarrollador de software enfocado en desarrollo web
+ Experiencia con Laravel, PHP, JavaScript y MySQL
 
-Here are some ideas to get you started:
+## Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* PHP / Laravel
+* JavaScript
+* MySQL
+* HTML / CSS
+* Git & GitHub
+
+## Proyectos destacados
+
+* Sistema de gestión de accesos (Laravel)
+* Juego de memoria (Web + APK)
+* Sitio web turístico (CodeIgniter)
+
+## Contacto
+
+* Correo:thay04alvarado@icloud.com
